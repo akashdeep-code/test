@@ -1,0 +1,52 @@
+{
+  "id" : "first",
+  "metainfo" : {
+    "label" : "first",
+    "autoLayout" : false,
+    "version" : 1,
+    "configuration" : {
+      "schema" : {
+        "type" : "record",
+        "fields" : [ ]
+      }
+    },
+    "isTranspiledPipeline" : false,
+    "publishDiagnosticMetrics" : false,
+    "processesVsModelFiles" : {
+      "single_value_query_4Wf0hBJco1LQzHfRAhYi4$$1MIlCLOQI_NMT8jKKkvrH" : "models/first/first__single_value_query.sql",
+      "xCJUna6xt5h0EPcQQb5Aa$$eenUGKN7oTz7rsPpiiDFQ" : "models/first/first__single_value_query.sql"
+    }
+  },
+  "processes" : {
+    "xCJUna6xt5h0EPcQQb5Aa$$eenUGKN7oTz7rsPpiiDFQ" : {
+      "id" : "xCJUna6xt5h0EPcQQb5Aa$$eenUGKN7oTz7rsPpiiDFQ",
+      "component" : "SQLStatement",
+      "metadata" : {
+        "label" : "single_value_query",
+        "x" : -140,
+        "y" : -140,
+        "phase" : 0,
+        "comment" : "Returns a constant value, often used for testing or as a placeholder in reports.",
+        "autoUpdateComment" : true
+      },
+      "properties" : {
+        "fileTabs" : [ {
+          "path" : "out",
+          "id" : "out",
+          "language" : "sql",
+          "content" : "Select 1 as a"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "4Wf0hBJco1LQzHfRAhYi4$$1MIlCLOQI_NMT8jKKkvrH",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    }
+  },
+  "connections" : [ ],
+  "component" : "Pipeline"
+}
